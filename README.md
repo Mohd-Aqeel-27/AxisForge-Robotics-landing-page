@@ -19,6 +19,7 @@ styles.css
 
 app.js
 
+README.md
 
 Live Preview
 The project is deployed online for easy access and sharing through Netlify.
