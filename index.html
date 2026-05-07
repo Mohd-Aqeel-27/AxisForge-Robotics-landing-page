@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AxisForge Robotics</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23070b0e'/%3E%3Cpath d='M18 34h28M32 20v28' stroke='%2339d5ff' stroke-width='7' stroke-linecap='round'/%3E%3Ccircle cx='44' cy='20' r='7' fill='%23ffb13b'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#" aria-label="AxisForge Robotics home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>AxisForge</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="#systems">Systems</a>
+          <a href="#cells">Automation Cells</a>
+          <a href="#metrics">Performance</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="nav-action" href="#contact">Plan a Cell</a>
+      </header>
+
+      <main>
+        <section class="hero" aria-label="Industrial robotics landing page">
+          <canvas id="robotScene" aria-label="Animated 3D industrial robot arm"></canvas>
+          <div class="scene-vignette" aria-hidden="true"></div>
+
+          <div class="hero-content">
+            <p class="eyebrow">Collaborative robotics • motion control • machine vision</p>
+            <h1>Industrial automation engineered for faster, safer production.</h1>
+            <p class="hero-copy">
+              AxisForge designs Cobot, SCARA, and Delta robot cells for precision assembly,
+              packaging, inspection, palletizing, and high-mix manufacturing lines.
+            </p>
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button primary" href="#contact">Start Your Automation Plan</a>
+              <a class="button secondary" href="#systems">Explore Robot Systems</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel" aria-label="Live production indicators">
+            <div>
+              <span class="panel-label">Cycle Time</span>
+              <strong>0.72s</strong>
+            </div>
+            <div>
+              <span class="panel-label">Vision Accuracy</span>
+              <strong>±0.04mm</strong>
+            </div>
+            <div>
+              <span class="panel-label">Uptime Target</span>
+              <strong>99.6%</strong>
+            </div>
+          </aside>
+        </section>
+
+        <section class="systems" id="systems">
+          <div class="section-heading">
+            <p class="eyebrow">Robot platforms</p>
+            <h2>Cells built around the right motion profile.</h2>
+          </div>
+          <div class="system-grid">
+            <article class="system-card">
+              <span class="system-icon cobot" aria-hidden="true"></span>
+              <h3>Cobot Lines</h3>
+              <p>Force-limited collaborative arms for tending, screwdriving, inspection, and flexible assembly.</p>
+            </article>
+            <article class="system-card">
+              <span class="system-icon scara" aria-hidden="true"></span>
+              <h3>SCARA Cells</h3>
+              <p>Fast horizontal motion for pick-and-place, dispensing, component insertion, and packaging.</p>
+            </article>
+            <article class="system-card">
+              <span class="system-icon delta" aria-hidden="true"></span>
+              <h3>Delta Systems</h3>
+              <p>Ultra-fast parallel robots for sorting, conveyor tracking, food handling, and lightweight transfer.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="cells" id="cells">
+          <div class="cell-copy">
+            <p class="eyebrow">Automation architecture</p>
+            <h2>From feasibility to factory floor.</h2>
+            <p>
+              We combine robot selection, end-of-arm tooling, PLC controls, safety guarding,
+              machine vision, and operator interfaces into production-ready systems.
+            </p>
+          </div>
+          <div class="workflow" aria-label="Automation workflow">
+            <div><span>01</span><strong>Process Study</strong></div>
+            <div><span>02</span><strong>Cell Simulation</strong></div>
+            <div><span>03</span><strong>Tooling Build</strong></div>
+            <div><span>04</span><strong>Line Integration</strong></div>
+          </div>
+        </section>
+
+        <section class="metrics" id="metrics">
+          <div>
+            <span class="metric-value">42%</span>
+            <span class="metric-label">average throughput lift</span>
+          </div>
+          <div>
+            <span class="metric-value">18</span>
+            <span class="metric-label">weeks typical deployment</span>
+          </div>
+          <div>
+            <span class="metric-value">24/7</span>
+            <span class="metric-label">remote diagnostics ready</span>
+          </div>
+        </section>
+
+        <section class="contact" id="contact">
+          <div class="contact-copy">
+            <p class="eyebrow">Build the next cell</p>
+            <h2>Bring us the part, the takt time, and the constraint.</h2>
+            <p>
+              Share a few production details and our automation team will map the right robot,
+              tooling, safety, and control architecture for your line.
+            </p>
+          </div>
+          <form class="contact-form" action="mailto:automation@axisforge.example" method="post" enctype="text/plain">
+            <div class="form-grid">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your name" autocomplete="name" required />
+              </label>
+              <label>
+                <span>Work Email</span>
+                <input type="email" name="email" placeholder="you@company.com" autocomplete="email" required />
+              </label>
+            </div>
+            <div class="form-grid">
+              <label>
+                <span>Robot Type</span>
+                <select name="robot_type" required>
+                  <option value="">Select system</option>
+                  <option value="Cobot">Cobot</option>
+                  <option value="SCARA">SCARA</option>
+                  <option value="Delta">Delta</option>
+                  <option value="Custom Cell">Custom Cell</option>
+                </select>
+              </label>
+              <label>
+                <span>Application</span>
+                <input type="text" name="application" placeholder="Assembly, packaging, inspection..." required />
+              </label>
+            </div>
+            <label>
+              <span>Project Details</span>
+              <textarea name="details" rows="5" placeholder="Part size, payload, cycle time, floor space, and current bottleneck"></textarea>
+            </label>
+            <button class="button primary" type="submit">Send Automation Brief</button>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
